@@ -1,0 +1,42 @@
+--- Web Framework & Server ---
+
+Flask==3.0.3
+flask-cors==5.0.0
+Werkzeug==3.0.6
+
+--- Database ---
+
+PyMySQL==1.1.2
+
+--- Deep Learning (PyTorch) ---
+
+注意: 下面是 CPU 版本的版本号，如果需要 GPU 加速，请前往 PyTorch 官网获取对应 CUDA 版本的安装命令。
+
+torch==1.10.0
+torchvision==0.11.0
+torchaudio==0.10.0
+
+--- Machine Learning & Data Science ---
+
+scikit-learn==1.3.2
+joblib==1.4.2
+pandas==1.5.3
+numpy==1.24.4
+pyradiomics==3.1.0
+scipy==1.10.1
+
+--- Medical Image Processing & Augmentation ---
+
+opencv-python==3.4.18.65
+SimpleITK==2.4.1
+pydicom==2.4.4
+Pillow==10.4.0
+matplotlib==3.7.5
+scikit-image==0.21.0
+albumentations==1.4.18
+
+--- Utilities ---
+
+requests==2.32.4
+colorama==0.4.6
+PyYAML==6.0.3

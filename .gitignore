@@ -1,0 +1,48 @@
+# ========================
+# Python & Flask 忽略项
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+ctai-env/
+
+# ========================
+# Node.js & Vue 前端忽略项
+# ========================
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# 深度学习 & 大文件忽略项 (非常重要！)
+# ========================
+# 忽略所有数据集文件
+dataset/
+*.npy
+*.dcm
+
+# 忽略临时上传和生成的图片
+uploads/
+runs/
+static/
+
+# 忽略庞大的模型权重文件 (建议打包放百度网盘，链接写在 README 里)
+*.h5
+*.pth
+*.pt
+*.ckpt
+*.pkl
+
+# ========================
+# IDE & 系统缓存文件
+# ========================
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
