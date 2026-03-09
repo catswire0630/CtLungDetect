@@ -163,7 +163,8 @@ npm run dev
 
 ## **📦 资源下载**
 
-* [预训练模型及测试数据](https://luna16.grand-challenge.org/Download/)
+* [测试数据](https://luna16.grand-challenge.org/Download/)
+* [模型资源](https://pan.baidu.com/s/1BIUQRTr_T1T-_E5MZzQccA?pwd=avmc)（提取码：avmc）
 
 ## **🏃‍♂️ 模型训练全流程 (Training Workflow)**
 
